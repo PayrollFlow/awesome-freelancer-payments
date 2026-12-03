@@ -56,6 +56,7 @@ See the full breakdown in the **[USDT Payments Handbook](https://github.com/Payr
 
 ## Invoicing Tools
 
+- **[Billsmith](https://billsmith.app/)** — Free invoice, estimate and receipt maker that runs in the browser with no account, with PDF or Word download, UK VAT and CIS deductions, and US sales tax.
 - **[Freelance Invoice Templates](https://github.com/PayrollFlow/freelance-invoice-templates)** — Free, ready-to-use invoice templates (including a USDT/crypto invoice) for international clients.
 - **Wave / Zoho Invoice / Invoice Ninja** — Free or low-cost invoicing apps for recurring billing.
 
