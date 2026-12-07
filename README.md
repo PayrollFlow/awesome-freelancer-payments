@@ -58,6 +58,7 @@ See the full breakdown in the **[USDT Payments Handbook](https://github.com/Payr
 
 - **[Freelance Invoice Templates](https://github.com/PayrollFlow/freelance-invoice-templates)** — Free, ready-to-use invoice templates (including a USDT/crypto invoice) for international clients.
 - **Wave / Zoho Invoice / Invoice Ninja** — Free or low-cost invoicing apps for recurring billing.
+- **[ChangeOrder](https://xbtsc.com/tools/change-order?utm_source=github&utm_medium=awesome&utm_campaign=freelancer-payments)** — Zero-login scope-creep change order & client sign-off links with automatic fee/timeline delta calculation and print-ready contract PDFs.
 
 ## Choosing a Method
 
