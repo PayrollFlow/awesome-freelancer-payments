@@ -58,6 +58,8 @@ See the full breakdown in the **[USDT Payments Handbook](https://github.com/Payr
 
 - **[Freelance Invoice Templates](https://github.com/PayrollFlow/freelance-invoice-templates)** — Free, ready-to-use invoice templates (including a USDT/crypto invoice) for international clients.
 - **Wave / Zoho Invoice / Invoice Ninja** — Free or low-cost invoicing apps for recurring billing.
+- **[Selfirm Platform Fee Calculator](https://www.selfirm.com/tools/platform-fee-calculator/)** — Free browser-only calculator to compare net payouts across Stripe, PayPal, Paddle, Lemon Squeezy and Shopify Payments (including international card and FX fees).
+- **[Selfirm Statement to Excel Converter](https://www.selfirm.com/tools/statement-converter/)** — Free, no sign-up converter that turns bank, Wise, PayPal, Stripe and credit card statements (PDF, CSV, OFX/QFX) into clean Excel workbooks.
 
 ## Choosing a Method
 
