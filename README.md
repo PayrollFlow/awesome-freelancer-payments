@@ -58,6 +58,7 @@ See the full breakdown in the **[USDT Payments Handbook](https://github.com/Payr
 
 - **[Freelance Invoice Templates](https://github.com/PayrollFlow/freelance-invoice-templates)** — Free, ready-to-use invoice templates (including a USDT/crypto invoice) for international clients.
 - **Wave / Zoho Invoice / Invoice Ninja** — Free or low-cost invoicing apps for recurring billing.
+- **[Zestify Invoice Generator & Fee Calculators](https://zestify7.online/invoice-generator/)** — Free browser-side PDF invoice and quote maker with local autosave and zero watermarks, paired with Stripe, PayPal, Square, and Upwork fee calculators.
 
 ## Choosing a Method
 
