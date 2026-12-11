@@ -56,6 +56,7 @@ See the full breakdown in the **[USDT Payments Handbook](https://github.com/Payr
 
 ## Invoicing Tools
 
+- **[Doc Tool Shed](https://doctoolshed.com/invoice/)** — Create an itemized invoice with a live preview and download it as an editable Word file or PDF.
 - **[Freelance Invoice Templates](https://github.com/PayrollFlow/freelance-invoice-templates)** — Free, ready-to-use invoice templates (including a USDT/crypto invoice) for international clients.
 - **Wave / Zoho Invoice / Invoice Ninja** — Free or low-cost invoicing apps for recurring billing.
 
