@@ -39,6 +39,7 @@ Getting paid in **USDT** (Tether) — a stablecoin pegged 1:1 to the US dollar �
 - **[PayrollFlow](https://payrollflow.io)** — Withdraw your balance to USDT on TRC20 / ERC20 / BEP20 with free withdrawals and a human review step before each payout.
 - **Self-custody wallets** (Trust Wallet, MetaMask, Tron wallets) — You hold the keys and receive USDT directly on-chain. Always match the network to the address.
 - **Exchange accounts** (Binance, OKX, Bybit, etc.) — Receive USDT, convert, and cash out to local currency where supported.
+- **[Caravel Pay Payment Links](https://caravelpay.app/link/)** — Shareable hosted payment links for freelancers and independent sellers without a website: clients pay by card, Apple Pay, Google Pay, PayPal, or Venmo, and payouts settle automatically in USDC on Polygon to your self-custody wallet (2% Caravel fee on top of card provider fees).
 
 ## Understanding USDT Networks (TRC20 / ERC20 / BEP20)
 
