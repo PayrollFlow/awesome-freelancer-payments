@@ -70,6 +70,7 @@ See the full breakdown in the **[USDT Payments Handbook](https://github.com/Payr
 | Want to collect client payments and choose bank **or** USDT at withdrawal | [PayrollFlow](https://payrollflow.io) |
 
 ## Fees & Safety Checklist
+- **[CinchDollars PayPal, Payoneer & Stripe Fee Calculator](https://www.cinchdollars.com/paypal-payoneer-stripe-fee-calculator)** — Free, zero-login side-by-side calculator to estimate processing fees and cross-border FX spreads before invoicing or withdrawing.
 
 - **Compare the effective rate**, not just the headline fee — FX spread often costs more than the stated transfer fee.
 - **Copy-paste or scan wallet addresses** — never type them by hand.
