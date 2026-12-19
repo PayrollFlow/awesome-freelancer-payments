@@ -57,6 +57,7 @@ See the full breakdown in the **[USDT Payments Handbook](https://github.com/Payr
 ## Invoicing Tools
 
 - **[Freelance Invoice Templates](https://github.com/PayrollFlow/freelance-invoice-templates)** — Free, ready-to-use invoice templates (including a USDT/crypto invoice) for international clients.
+- **[Ratecard](https://ratecard.acebiomedlabs.com/)** — Free rate calculator and quote builder (English/Spanish) that works out an hourly or day rate from target income; a paid plan adds accept and deposit-payment buttons on quotes, plus invoices.
 - **Wave / Zoho Invoice / Invoice Ninja** — Free or low-cost invoicing apps for recurring billing.
 
 ## Choosing a Method
