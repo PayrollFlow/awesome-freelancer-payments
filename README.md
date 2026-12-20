@@ -57,6 +57,7 @@ See the full breakdown in the **[USDT Payments Handbook](https://github.com/Payr
 ## Invoicing Tools
 
 - **[Freelance Invoice Templates](https://github.com/PayrollFlow/freelance-invoice-templates)** — Free, ready-to-use invoice templates (including a USDT/crypto invoice) for international clients.
+- **[PixelNoteStudio Free Calculators](https://pixelnotestudio.github.io/seller-delivery-calculators/)** — Free, no-sign-up browser calculators that show what a freelancer or creator actually keeps: platform and payment fees (Gumroad, Etsy, Payhip, Ko-fi, Stripe, PayPal), target-income hourly rate and project quotes, and VAT and freelancer income tax.
 - **Wave / Zoho Invoice / Invoice Ninja** — Free or low-cost invoicing apps for recurring billing.
 
 ## Choosing a Method
