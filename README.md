@@ -57,6 +57,7 @@ See the full breakdown in the **[USDT Payments Handbook](https://github.com/Payr
 ## Invoicing Tools
 
 - **[Freelance Invoice Templates](https://github.com/PayrollFlow/freelance-invoice-templates)** — Free, ready-to-use invoice templates (including a USDT/crypto invoice) for international clients.
+- **[TRC20 Ops Toolkit](https://github.com/yjb98hrh9b-eng/trc20-ops-toolkit)** — Open-source zero-private-key CLI and browser validator for verifying TRON Base58Check addresses and incoming USDT (TRC20) invoice payments.
 - **Wave / Zoho Invoice / Invoice Ninja** — Free or low-cost invoicing apps for recurring billing.
 
 ## Choosing a Method
