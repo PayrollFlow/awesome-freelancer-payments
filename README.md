@@ -56,6 +56,7 @@ See the full breakdown in the **[USDT Payments Handbook](https://github.com/Payr
 
 ## Invoicing Tools
 
+- **[FocusBill](https://www.focusbill.me/invoice-generator)** — Create an itemized PDF invoice for hourly or fixed-fee work and deduct a deposit from the balance due.
 - **[Freelance Invoice Templates](https://github.com/PayrollFlow/freelance-invoice-templates)** — Free, ready-to-use invoice templates (including a USDT/crypto invoice) for international clients.
 - **Wave / Zoho Invoice / Invoice Ninja** — Free or low-cost invoicing apps for recurring billing.
 
