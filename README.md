@@ -22,6 +22,7 @@ Cross-border freelancing has a payment problem: bank wires are slow and expensiv
 Accounts that let you collect client payments and withdraw to your bank or a crypto wallet.
 
 - **[PayrollFlow](https://payrollflow.io)** — A payment account for global freelancers and contractors. Collect client payments in USD or EUR, then withdraw to a **USDT wallet on TRC20, ERC20, or BEP20**, or to a local bank. Every withdrawal is reviewed before funds are sent — a safety check against wrong-address and wrong-network mistakes — and typically completes within a few hours. 👉 **[Get started](https://app.payrollflow.io)**
+- **[SwapRoute Pay](https://botshelfvampire.com/swaproute-pay/?lang=en)** — Non-custodial payment links and QR codes for receiving USDC or USDT on seven EVM networks, where the payer's funds go directly to the recipient's wallet, with a 0.25% fee; also offers gift links and a payment button for websites.
 - **Deel / Remote / Multiplier** — Contractor-management platforms aimed at companies that hire globally; handle contracts, compliance, and payouts.
 - **Payoneer** — Widely accepted receiving accounts and a prepaid card; common on marketplaces.
 - **Wise (formerly TransferWise)** — Multi-currency account with mid-market FX rates and local receiving details in several currencies.
