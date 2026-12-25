@@ -56,6 +56,7 @@ See the full breakdown in the **[USDT Payments Handbook](https://github.com/Payr
 
 ## Invoicing Tools
 
+- **[E-Rechnung QuickCheck & GiroCode Studio](https://github.com/burakkalpak95-prog/e-rechnung-girocode-tools)** — Open-source (MIT), browser-local EU EN 16931 e-invoice validator (XRechnung / ZUGFeRD / Factur-X) and SEPA EPC069-12 GiroCode QR invoice generator for European freelancers.
 - **[Freelance Invoice Templates](https://github.com/PayrollFlow/freelance-invoice-templates)** — Free, ready-to-use invoice templates (including a USDT/crypto invoice) for international clients.
 - **Wave / Zoho Invoice / Invoice Ninja** — Free or low-cost invoicing apps for recurring billing.
 
