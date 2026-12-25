@@ -84,6 +84,7 @@ See the full breakdown in the **[USDT Payments Handbook](https://github.com/Payr
 - [Get Paid Internationally](https://github.com/PayrollFlow/get-paid-internationally) — country-by-country guides for freelancers
 - [PayrollFlow Use Cases](https://github.com/PayrollFlow/payrollflow-use-cases) — real-world scenarios for freelancers, agencies, and remote teams
 - [PayrollFlow Blog](https://payrollflow.io/blog) — practical articles on getting paid across borders
+- [Stripe Fee Calculator](https://stripe-fee-calculator-six.vercel.app/) — free, no-signup calculator to check what Stripe keeps on a client payment (2.9% + 30¢ US domestic, more for international cards) and what to invoice to net an exact amount
 
 ## Contributing
 
