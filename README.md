@@ -57,6 +57,7 @@ See the full breakdown in the **[USDT Payments Handbook](https://github.com/Payr
 ## Invoicing Tools
 
 - **[Freelance Invoice Templates](https://github.com/PayrollFlow/freelance-invoice-templates)** — Free, ready-to-use invoice templates (including a USDT/crypto invoice) for international clients.
+- **[Miracle Tools Payment Reminder Pack](https://miracletools.studio/free/payment-reminders/)** — Free copy-paste prompts with worked examples for chasing a late invoice, from a friendly heads-up to a final notice, plus a payment-plan proposal template.
 - **Wave / Zoho Invoice / Invoice Ninja** — Free or low-cost invoicing apps for recurring billing.
 
 ## Choosing a Method
