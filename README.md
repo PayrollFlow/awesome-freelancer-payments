@@ -77,6 +77,7 @@ See the full breakdown in the **[USDT Payments Handbook](https://github.com/Payr
 - **Send a small test amount** for a new address or a large payment.
 - **Keep records** — invoice, transaction hash/reference, date, and amount, for tax.
 - On-chain transfers are **irreversible** — there is no chargeback, so verify the recipient.
+- **[来财商店store](https://trxgasfee.com/en/tools/trc20-energy-calculator/)** — Free English and Chinese calculator comparing the cost of burning TRX with renting energy for USDT TRC20 transfers.
 
 ## Guides & Further Reading
 
