@@ -57,6 +57,7 @@ See the full breakdown in the **[USDT Payments Handbook](https://github.com/Payr
 ## Invoicing Tools
 
 - **[Freelance Invoice Templates](https://github.com/PayrollFlow/freelance-invoice-templates)** — Free, ready-to-use invoice templates (including a USDT/crypto invoice) for international clients.
+- **[Invoice Due Date Calculator](https://z-ax.com/invoicemaker/invoice-due-date-calculator/)**: free browser tool that gives the exact due date for net 7, 15, 30 or 60 payment terms from the invoice date, useful when terms cross a month or year end.
 - **Wave / Zoho Invoice / Invoice Ninja** — Free or low-cost invoicing apps for recurring billing.
 
 ## Choosing a Method
